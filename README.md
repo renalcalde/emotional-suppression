@@ -9,11 +9,11 @@ more inclined to suppress their emotions compared to females.
 
 Link to the data source can be found [here](https://www.icpsr.umich.edu/web/NACDA/studies/38862/versions/V2/summary?tenant=icpsr&archive=nacda).
 
-The R script that cleaned and statistical analyzed the data can be found [here](emotional-suppression.R).
-
 Read the full academic paper [here](docs/academic-research-paper.pdf).
 
 View the academic poster [here](docs/academic-poster.png).
+
+The R script that cleaned and statistical analyzed the data can be found [here](emotional-suppression.R).
 
 ## Data Overview & Tools
 
