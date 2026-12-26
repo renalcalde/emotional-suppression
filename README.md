@@ -1,4 +1,3 @@
-
 # 🧠 Sex Differences in Emotional Suppression
 > An academic research project exploring the relationship between sex and emotional suppression.
 
