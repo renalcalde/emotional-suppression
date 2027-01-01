@@ -85,3 +85,7 @@ emotional-suppression/
 └── README.md                             # Project overview
 ```
 
+<br>
+
+*Completed March 2025*
+
